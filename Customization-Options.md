@@ -1,7 +1,7 @@
 Whitelist Configuration:
 Add trusted IP addresses to VIP_IPS.txt, one per line.
 Example: 
-192.168.1.1  
+192.168.1.1
 61.246.2.99
 61.246.2.101
 192.168.1.10
