@@ -14,6 +14,7 @@ Example:
 Adjust the script to retain logs for a specific period by modifying the log cleanup section:  
 
 
-`:: Retain logs for 7 days  `
+`:: Retain logs for 7 days  `  
+
 `forfiles /p "C:\MailEnable-Security-Script\logs" /m *.log /d -7 /c "cmd /c del @file"`
 
