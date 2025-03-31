@@ -1,7 +1,7 @@
 ⚙️ Script Execution Flow
 1.	Log Cleanup:
 	
-         - Deletes old log files (failed_ips.txt, debug_log.txt, etc.)
+         * Deletes old log files (failed_ips.txt, debug_log.txt, etc.)
 	 - Ensures a clean environment before processing logs.
 		
 2.	Log Extraction:
